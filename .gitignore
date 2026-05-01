@@ -4,6 +4,9 @@ source/
 # Generated map tiles (e.g., .mbtiles files)
 generated/
 
+# Coastline data
+coastline/
+
 # OS generated files
 .DS_Store
 Thumbs.db
