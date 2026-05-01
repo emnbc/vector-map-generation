@@ -1,0 +1,9 @@
+# Downloaded raw OSM data (e.g., .pbf files)
+source/
+
+# Generated map tiles (e.g., .mbtiles files)
+generated/
+
+# OS generated files
+.DS_Store
+Thumbs.db

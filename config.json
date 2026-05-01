@@ -1,0 +1,19 @@
+{
+  "options": {
+    "paths": {
+      "root": "/data",
+      "fonts": "fonts",
+      "styles": "."
+    }
+  },
+  "data": {
+    "openmaptiles": {
+      "mbtiles": "generated/my-map.mbtiles"
+    }
+  },
+  "styles": {
+    "my-style": {
+      "style": "style.json"
+    }
+  }
+}
